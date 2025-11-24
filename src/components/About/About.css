@@ -1,0 +1,87 @@
+.about-section{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.main{
+  margin-top: -2.2rem;
+  width: 69%;
+  text-align: center;
+  line-height: 1.2;
+  color: var(--color-primary);
+}
+
+.about-section h2{
+  font-weight: 700;
+}
+
+.skills{
+ display: flex;
+ gap: 1.2rem;
+ margin-top: 1.9rem;
+}
+
+.skills article{
+  background: var(--color-primary);
+  padding: 2rem;
+  border-radius: 2rem;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.2rem;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.skills article p{
+ text-align: center;
+ color: var(--color-bg);
+ font-weight: 500;
+ font-size: .9rem;
+ line-height: 1.5;
+}
+
+.skills article h3{
+  font-weight: 500;
+  color: var(--color-accent);
+}
+
+.skills article:hover{
+  transform: scale(1.1);
+}
+
+@media screen and (max-width: 1024px) {
+  .hero-section{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .main-hero p{
+    width: 100%;
+    font-size: .9rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .main{
+  width: 100%;
+  font-size: .9rem;
+  
+}
+  .about-section{
+   padding-left: 1rem;
+   padding-right: 1rem;
+  }
+  .main-hero p{
+    width: 100%;
+    font-size: .9rem;
+  }
+
+  .skills{
+    flex-direction: column;
+  }
+}
